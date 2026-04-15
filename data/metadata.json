@@ -1,0 +1,38 @@
+{
+  "dataset_name": "TBL Single Cell UMAP",
+  "n_cells": 164535,
+  "n_celltypes": 28,
+  "cell_types": ["Blood Endothelial", "cDC1", "cDC2", "CXCL9⁺ inflammatory moDC", "Cycling cells", "Cytotoxic T/NKT", "DCSTAMP⁺ fusion macrophages", "Fibroblasts", "Follicular B cells", "Follicular DCs", "FOLR2⁺ resident macrophages", "Germinal B cells", "IFN-stimulated T cells", "LAMP3 DC", "Lymphatic Endothelial", "Mast cells", "Memory B cells", "migratory LC, inflammatory LC", "Naïve B cells", "Naive T cells", "NK cells", "pDC", "Plasma cells", "SPP1 remodeling macrophages", "Th17", "TIMD4⁺ resident macrophages", "Treg", "Type I IFN macrophages"],
+  "n_genes": 500,
+  "has_polygons": false,
+  "has_proteins": false,
+  "n_proteins": 0,
+  "bounds": {
+    "x_min": -11.9298,
+    "x_max": 10.5491,
+    "y_min": -16.4224,
+    "y_max": 10.1803
+  },
+  "celltype_col": "subtype",
+  "assay_name": "RNA",
+  "reduction_name": "umap",
+  "expression_layer": "data",
+  "source_object": "TBL_cleaned",
+  "annotations": {
+    "celltype": {
+      "label": "subtype",
+      "cell_types": ["Blood Endothelial", "cDC1", "cDC2", "CXCL9⁺ inflammatory moDC", "Cycling cells", "Cytotoxic T/NKT", "DCSTAMP⁺ fusion macrophages", "Fibroblasts", "Follicular B cells", "Follicular DCs", "FOLR2⁺ resident macrophages", "Germinal B cells", "IFN-stimulated T cells", "LAMP3 DC", "Lymphatic Endothelial", "Mast cells", "Memory B cells", "migratory LC, inflammatory LC", "Naïve B cells", "Naive T cells", "NK cells", "pDC", "Plasma cells", "SPP1 remodeling macrophages", "Th17", "TIMD4⁺ resident macrophages", "Treg", "Type I IFN macrophages"],
+      "n_celltypes": 28
+    },
+    "seurat_clusters": {
+      "label": "Seurat Cluster",
+      "cell_types": ["0", "1", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "2", "20", "21", "22", "23", "24", "25", "26", "3", "4", "5", "6", "7", "8", "9"],
+      "n_celltypes": 27
+    },
+    "orig.ident": {
+      "label": "Sample",
+      "cell_types": ["CIC108", "CIC16", "CIC39", "CIC42", "CIC48", "CIC62", "SeuratProject"],
+      "n_celltypes": 7
+    }
+  }
+}
