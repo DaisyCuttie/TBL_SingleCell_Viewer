@@ -3,7 +3,7 @@
   "n_cells": 164535,
   "n_celltypes": 28,
   "cell_types": ["Blood Endothelial", "cDC1", "cDC2", "CXCL9⁺ inflammatory moDC", "Cycling cells", "Cytotoxic T/NKT", "DCSTAMP⁺ fusion macrophages", "Fibroblasts", "Follicular B cells", "Follicular DCs", "FOLR2⁺ resident macrophages", "Germinal B cells", "IFN-stimulated T cells", "LAMP3 DC", "Lymphatic Endothelial", "Mast cells", "Memory B cells", "migratory LC, inflammatory LC", "Naïve B cells", "Naive T cells", "NK cells", "pDC", "Plasma cells", "SPP1 remodeling macrophages", "Th17", "TIMD4⁺ resident macrophages", "Treg", "Type I IFN macrophages"],
-  "n_genes": 500,
+  "n_genes": 992,
   "has_polygons": false,
   "has_proteins": false,
   "n_proteins": 0,
